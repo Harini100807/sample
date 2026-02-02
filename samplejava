@@ -1,0 +1,6 @@
+import java.util.Scanner;
+public class Main{
+public static void main(String[] args){
+Scanner.out.println("it is a sample file");
+}
+}
